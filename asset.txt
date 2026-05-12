@@ -1,0 +1,28 @@
+COLOR PALETTE
+primarynya #CFECF3 
+secondarynya #F9B2D7 
+complementary #F6FFDC
+
+FONT STYLE
+Poppins, sans serif
+Playfair Display, serif
+
+album h2h: https://hatchuu.com/public/gallery/album/the-chase
+album ive di web starship
+album newjeans: https://sites.google.com/view/newjeans-photo-archive/home/album?authuser=0
+nj: https://kpop.fandom.com/wiki/NewJeans/Gallery
+le ssera: https://le-sserafim.fandom.com/wiki/LE_SSERAFIM/Gallery
+
+carousel
+<div class="carousel">
+                    <div class="sliding">
+                        <img src="asset/img/carousel1.jpg" alt="" class="slide">
+                        <img src="asset/img/carousel2.jpg" alt="" class="slide">
+                        <img src="asset/img/carousel3.jpg" alt="" class="slide">
+                        <img src="asset/img/carousel4.jpg" alt="" class="slide">
+                        <img src="asset/img/carousel5.jpg" alt="" class="slide">
+                    </div>
+
+            <button class="prev">❮</button>
+            <button class="next">❯</button>
+        </div>

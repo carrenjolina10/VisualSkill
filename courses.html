@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Courses</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="home.html" class="navbar-logo">Visual<span style="color:var(--secondary)">Skill</span><span class="logo-dot"></span></a>
+    <ul class="navbar-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="courses.html" class="active">Courses</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="gallery.html">Gallery</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="courses.html">Courses</a>
+  <a href="career.html">Career</a>
+  <a href="about.html">About Us</a>
+  <a href="gallery.html">Gallery</a>
+</div>
+
+<div class="page-banner">
+  <div class="page-banner-inner">
+    <h1>All Courses</h1>
+    <p>Explore 120+ dance courses according to Korean, Japanese, etc.</p>
+  </div>
+</div>
+
+<section class="section">
+  <div class="container">
+    <div class="filter-bar">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="design">K-Pop</button>
+      <button class="filter-btn" data-filter="illustration">Ballet</button>
+      <button class="filter-btn" data-filter="typography">Hip-Hop</button>
+      <button class="filter-btn" data-filter="branding">Contemporary</button>
+      <button class="filter-btn" data-filter="motion">Traditional</button>
+    </div>
+
+    <div class="courses-full-grid">
+
+      <div class="course-card" data-cat="design">
+        <div class="course-thumb bg-primary"><img src="asset/card/jiwo carmen stella.png" alt=""></div>
+        <div class="course-body">
+          <div class="course-meta"><span class="course-cat"></span></div>
+          <h3>Korean Idol Dancing</h3>
+          <p>Master the art of K-Pop Idol dancing on the stage.</p>
+          <div class="course-footer">
+            <span class="duration">6 hours</span>
+            <span class="level pill">Intermediate</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card" data-cat="design">
+        <div class="course-thumb" style="background:#e0f2fe;"><img src="asset/card/ssera unfor.png" alt=""></div>
+        <div class="course-body">
+          <div class="course-meta"><span class="course-cat"></span></div>
+          <h3>Basic Dancing Fundamentals</h3>
+          <p>Learn the basic principles of dancing step by steps.</p>
+          <div class="course-footer">
+            <span class="duration">3 hours</span>
+            <span class="level pill">Beginner</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card" data-cat="illustration">
+        <div class="course-thumb bg-secondary"><img src="asset/card/wy balet.png" alt=""></div>
+        <div class="course-body">
+          <div class="course-meta"><span class="course-cat"></span></div>
+          <h3>Basic Ballet</h3>
+          <p>Discover how to do ballet like a profesional ballerina.</p>
+          <div class="course-footer">
+            <span class="duration">4 hours</span>
+            <span class="level pill">All Levels</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card" data-cat="illustration">
+        <div class="course-thumb" style="background:#fef3c7;"><img src="asset/card/balet rame.png" alt=""></div>
+        <div class="course-body">
+          <div class="course-meta"><span class="course-cat"></span></div>
+          <h3>Ballet</h3>
+          <p>Create unique, expressive characters with strong personality through your performance.</p>
+          <div class="course-footer">
+            <span class="duration">5 hours</span>
+            <span class="level pill">All Levels</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card" data-cat="typography">
+        <div class="course-thumb bg-comp"><img src="asset/card/hiphop.png" alt=""></div>
+        <div class="course-body">
+          <div class="course-meta"><span class="course-cat"></span></div>
+          <h3>Hip-Hop Mastery</h3>
+          <p>Discover how to do different dance style</p>
+          <div class="course-footer">
+            <span class="duration">6 hours</span>
+            <span class="level pill">Intermediate</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card" data-cat="branding">
+        <div class="course-thumb" style="background:#fce7f3;"><img src="asset/card/kontemporer2.png" alt=""></div>
+        <div class="course-body">
+          <div class="course-meta"><span class="course-cat"></span></div>
+          <h3>Contemporary Fundamentals</h3>
+          <p>Build a strong basic of contemporary dancing.</p>
+          <div class="course-footer">
+            <span class="duration">4 hours</span>
+            <span class="level pill">Beginner</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card" data-cat="branding">
+        <div class="course-thumb" style="background:#d1fae5;"><img src="asset/card/kontemporer.png" alt=""></div>
+        <div class="course-body">
+          <div class="course-meta"><span class="course-cat"></span></div>
+          <h3>Contemporary Dance</h3>
+          <p>Create meaningful story from only dancing.</p>
+          <div class="course-footer">
+            <span class="duration">2hours</span>
+            <span class="level pill">Beginner</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card" data-cat="motion">
+        <div class="course-thumb" style="background:#ede9fe;"><img src="asset/card/traditional.png" alt="">
+        </div>
+        <div class="course-body">
+          <div class="course-meta"><span class="course-cat"></span></div>
+          <h3>Traditional Dance</h3>
+          <p>Bring your traditional art to your own stage.</p>
+          <div class="course-footer">
+            <span class="duration">3 hours</span>
+            <span class="level pill">Beginner</span>
+          </div>
+        </div>
+      </div>
+
+      <div class="course-card" data-cat="design">
+        <div class="course-thumb" style="background:#fef9c3;"><img src="asset/card/h2h group lapangan.png" alt=""></div>
+        <div class="course-body">
+          <div class="course-meta"><span class="course-cat"></span></div>
+          <h3>K-Pop</h3>
+          <p>Learn how to impress your audiens with your dance and presence.</p>
+          <div class="course-footer">
+            <span class="duration">2 hours</span>
+            <span class="level pill">Intermediate</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+</section>
+
+<section style="background:var(--primary); padding: 64px 24px;">
+  <div class="container" style="text-align:center;">
+    <span class="section-label">Start Learning Today</span>
+    <h2 style="margin-bottom:12px;">Your Art Journey Starts Here</h2>
+    <p style="margin-bottom:28px; max-width:480px; margin-left:auto; margin-right:auto;">Create a free account and access beginner courses with no credit card required.</p>
+    <a href="register.html" class="btn btn-primary">Create Free Account</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="navbar-logo" style="color:white;">Visual<span style="color:var(--secondary)">Skill</span> <span class="logo-dot"></span></div>
+        <p>Indonesia's creative learning platform for the next generation of dancers and makers.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="courses.html">Basic Dance</a></li>
+          <li><a href="courses.html">K-Pop</a></li>
+          <li><a href="courses.html">Ballet</a></li>
+          <li><a href="courses.html">Hip-Hop</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="about.html">Vision & Mission</a></li>
+          <li><a href="career.html">Work With Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VisualSkill · Part of SkillSkill. All rights reserved.</p>
+      <div class="footer-sosials">
+        <div class="sosial-icon">𝕏</div>
+        <div class="sosial-icon">in</div>
+        <div class="sosial-icon">ig</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<script src="js/main.js"></script>
+</body>
+</html>

@@ -1,0 +1,359 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Gallery</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<!-- NAVBAR -->
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="home.html" class="navbar-logo">Visual<span style="color:var(--secondary)">Skill</span><span class="logo-dot"></span></a>
+    <ul class="navbar-links">
+      <li><a href="home.html">Home</a></li>
+      <li><a href="courses.html">Courses</a></li>
+      <li><a href="career.html">Career</a></li>
+      <li><a href="about.html">About Us</a></li>
+      <li><a href="gallery.html" class="active">Gallery</a></li>
+    </ul>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="courses.html">Courses</a>
+  <a href="career.html">Career</a>
+  <a href="about.html">About Us</a>
+  <a href="gallery.html">Gallery</a>
+</div>
+
+<!-- PAGE BANNER -->
+<div class="page-banner">
+  <div class="page-banner-inner">
+    <h1>Documentation Gallery</h1>
+    <p>A peek into our classes, events, performances, and the community behind VisualSkill.</p>
+  </div>
+</div>
+
+<!-- MAIN GALLERY SECTION -->
+<section class="section">
+  <div class="container">
+
+    <!-- Stats strip -->
+    <div class="gallery-stats">
+      <div class="gallery-stat">
+        <span class="num">240+</span>
+        <span class="label">Photos</span>
+      </div>
+      <div class="gallery-stat">
+        <span class="num">18</span>
+        <span class="label">Events Documented</span>
+      </div>
+      <div class="gallery-stat">
+        <span class="num">12</span>
+        <span class="label">Classes</span>
+      </div>
+      <div class="gallery-stat">
+        <span class="num">5</span>
+        <span class="label">Performances</span>
+      </div>
+    </div>
+
+    <!-- Filter -->
+    <div class="gallery-filter">
+      <button class="filter-btn active" data-filter="all">All</button>
+      <button class="filter-btn" data-filter="class">Classes</button>
+      <button class="filter-btn" data-filter="performance">Performances</button>
+      <button class="filter-btn" data-filter="event">Events</button>
+      <button class="filter-btn" data-filter="bts">Behind the Scenes</button>
+    </div>
+
+    <!-- Masonry Grid -->
+    <div class="gallery-grid">
+
+      <!-- 1 -->
+      <div class="gallery-item" data-cat="class"
+           data-title="Beginner K-Pop Class — Batch 7"
+           data-sub="Studio A · March 2025">
+        <div class="gallery-placeholder tall" style="background:var(--primary);">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/class4.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Beginner K-Pop Class — Batch 7</div>
+          <div class="gallery-overlay-sub">Studio A · March 2025</div>
+        </div>
+      </div>
+
+      <!-- 2 -->
+      <div class="gallery-item" data-cat="performance"
+           data-title="Year-End Showcase 2024"
+           data-sub="Gedung Kesenian · December 2024">
+        <div class="gallery-placeholder" style="background:var(--secondary);">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/perform1.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Year-End Showcase 2024</div>
+          <div class="gallery-overlay-sub">Mnet · December 2024</div>
+        </div>
+      </div>
+
+      <!-- 3 -->
+      <div class="gallery-item" data-cat="event"
+           data-title="K-Pop Dance Festival — Bogor"
+           data-sub="Bogor Trade Mall · February 2025">
+        <div class="gallery-placeholder tall" style="background:var(--complementary);">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/event3.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">K-Pop Dance Festival — Bogor</div>
+          <div class="gallery-overlay-sub">Bogor Trade Mall · February 2025</div>
+        </div>
+      </div>
+
+      <!-- 4 -->
+      <div class="gallery-item" data-cat="bts"
+           data-title="Rehearsal Day — FEVER Choreo"
+           data-sub="Studio B · January 2025">
+        <div class="gallery-placeholder short" style="background:#fce7f3;">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/bts1.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Rehearsal Day — The Chase Choreo</div>
+          <div class="gallery-overlay-sub">Studio B · January 2025</div>
+        </div>
+      </div>
+
+      <!-- 5 -->
+      <div class="gallery-item" data-cat="class"
+           data-title="Intermediate Hip-Hop K-Pop Fusion"
+           data-sub="Studio A · April 2025">
+        <div class="gallery-placeholder" style="background:#dbeafe;">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/class2.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Intermediate Hip-Hop K-Pop Fusion</div>
+          <div class="gallery-overlay-sub">Studio A · April 2025</div>
+        </div>
+      </div>
+
+      <!-- 6 -->
+      <div class="gallery-item" data-cat="performance"
+           data-title="Mini Concert — Hybe Hits Edition"
+           data-sub="VisualSkill Stage · November 2024">
+        <div class="gallery-placeholder tall">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/perform2.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Mini Concert — Hybe Hits Edition</div>
+          <div class="gallery-overlay-sub">VisualSkill Stage · November 2024</div>
+        </div>
+      </div>
+
+      <!-- 7 -->
+      <div class="gallery-item" data-cat="bts"
+           data-title="Costume Fitting — Showcase Prep"
+           data-sub="Studio HQ · November 2024">
+        <div class="gallery-placeholder short" style="background:#fef3c7;">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/bts2.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Costume Fitting — Showcase Prep</div>
+          <div class="gallery-overlay-sub">Studio HQ · November 2024</div>
+        </div>
+      </div>
+
+      <!-- 8 -->
+      <div class="gallery-item" data-cat="event"
+           data-title="Workshop: Mirror Training Session"
+           data-sub="Studio C · March 2025">
+        <div class="gallery-placeholder" style="background:var(--primary);">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/event2.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Workshop: Mirror Training Session</div>
+          <div class="gallery-overlay-sub">Studio C · March 2025</div>
+        </div>
+      </div>
+
+      <!-- 9 -->
+      <div class="gallery-item" data-cat="class"
+           data-title="Advanced Class — BLACKPINK Special"
+           data-sub="Studio A · May 2025">
+        <div class="gallery-placeholder tall" style="background:var(--secondary);">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/class3.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-icon"></div>
+          <div class="gallery-overlay-title">Advanced Class — H2H Special</div>
+          <div class="gallery-overlay-sub">Studio A · May 2025</div>
+        </div>
+      </div>
+
+      <!-- 10 -->
+      <div class="gallery-item" data-cat="performance"
+           data-title="Street Performance — Car Free Day"
+           data-sub="Jl. Sudirman · January 2025">
+        <div class="gallery-placeholder" style="background:var(--complementary);">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/perform3.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Street Performance — Car Free Day</div>
+          <div class="gallery-overlay-sub">Sudirman Street · January 2025</div>
+        </div>
+      </div>
+
+      <!-- 11 -->
+      <div class="gallery-item" data-cat="bts"
+           data-title="Instructor Prep — New Choreo Breakdown"
+           data-sub="Studio B · February 2025">
+        <div class="gallery-placeholder" style="background:#fce7f3;">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/bts3.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Instructor Prep — New Choreo Breakdown</div>
+          <div class="gallery-overlay-sub">Studio B · February 2025</div>
+        </div>
+      </div>
+
+      <!-- 12 -->
+      <div class="gallery-item" data-cat="event"
+           data-title="Open House — Free Trial Classes"
+           data-sub="VisualSkill HQ · April 2025">
+        <div class="gallery-placeholder short" style="background:#d1fae5;">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/event1.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Open House — Free Trial Classes</div>
+          <div class="gallery-overlay-sub">VisualSkill HQ · April 2025</div>
+        </div>
+      </div>
+
+      <div class="gallery-item" data-cat="class"
+           data-title="Kids K-Pop Class — Weekend Batch"
+           data-sub="Studio C · March 2025">
+        <div>
+          <img src="asset/class1.jpg" alt="">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-icon"></div>
+          <div class="gallery-overlay-title">H2H K-Pop Class, Weekend Batch</div>
+          <div class="gallery-overlay-sub">SM Ent · March 2025</div>
+        </div>
+      </div>
+
+      <!-- 14 -->
+      <div class="gallery-item" data-cat="performance"
+           data-title="Graduation Showcase — Batch 6"
+           data-sub="Auditorium GKJ · October 2024">
+        <div class="gallery-placeholder tall">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/perform4.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Graduation Showcase — Batch 6</div>
+          <div class="gallery-overlay-sub">Auditorium GKJ · October 2024</div>
+        </div>
+      </div>
+
+      <!-- 15 -->
+      <div class="gallery-item" data-cat="bts"
+           data-title="Recording Session — Content Creator Day"
+           data-sub="Studio A · May 2025">
+        <div class="gallery-placeholder" style="background:#ede9fe;">
+          <span style="font-size:0.72rem;font-weight:600;color:var(--text-muted);"><img src="asset/bts4.jpg" alt=""></span>
+        </div>
+        <div class="gallery-overlay">
+          <div class="gallery-overlay-title">Recording Session — Content Creator Day</div>
+          <div class="gallery-overlay-sub">Studio A · May 2025</div>
+        </div>
+      </div>
+
+    </div>
+
+  </div>
+</section>
+
+<section style="background:var(--secondary); padding:64px 24px;">
+  <div class="container" style="text-align:center;">
+    <h2 style="margin-bottom:12px;">Want to Be Part of This?</h2>
+    <p style="max-width:440px; margin: 0 auto 28px;">Join our community, take a class, and get documented in our next gallery update.</p>
+    <a href="courses.html" class="btn btn-primary">Join VisualSkill</a>
+  </div>
+</section>
+
+<footer>
+  <div class="footer-inner">
+    <div class="footer-grid">
+      <div class="footer-brand">
+        <div class="navbar-logo" style="color:white;">Visual<span style="color:var(--secondary)">Skill</span> <span class="logo-dot"></span></div>
+        <p>Indonesia's creative learning platform for the next generation of dancers and makers.</p>
+      </div>
+      <div class="footer-col">
+        <h4>Platform</h4>
+        <ul>
+          <li><a href="courses.html">Courses</a></li>
+          <li><a href="career.html">Career</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="gallery.html">Gallery</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Learn</h4>
+        <ul>
+          <li><a href="courses.html">Basic Dance</a></li>
+          <li><a href="courses.html">K-Pop</a></li>
+          <li><a href="courses.html">Ballet</a></li>
+          <li><a href="courses.html">Hip-Hop</a></li>
+        </ul>
+      </div>
+      <div class="footer-col">
+        <h4>Company</h4>
+        <ul>
+          <li><a href="about.html">Our Story</a></li>
+          <li><a href="about.html">Vision & Mission</a></li>
+          <li><a href="career.html">Work With Us</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <p>© 2025 VisualSkill · Part of SkillSkill. All rights reserved.</p>
+      <div class="footer-sosials">
+        <div class="sosial-icon">𝕏</div>
+        <div class="sosial-icon">in</div>
+        <div class="sosial-icon">ig</div>
+      </div>
+    </div>
+  </div>
+</footer>
+
+<div class="lightbox" id="lightbox">
+  <div class="lightbox-inner">
+    <div class="lightbox-media" id="lbMedia"></div>
+    <div class="lightbox-info">
+      <div class="lightbox-info-text">
+        <h3 id="lbTitle"></h3>
+        <p id="lbSub"></p>
+      </div>
+      <div style="display:flex; gap:8px; align-items:center; flex-shrink:0;">
+        <div class="lightbox-nav">
+          <button class="lightbox-arrow" id="lbPrev">←</button>
+          <button class="lightbox-arrow" id="lbNext">→</button>
+        </div>
+        <button class="lightbox-close" id="lbClose">✕</button>
+      </div>
+    </div>
+  </div>
+</div>
+
+<script src="js/main.js"></script>
+</body>
+</html>

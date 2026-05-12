@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Register</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+<nav class="navbar">
+  <div class="navbar-inner">
+    <a href="index.html" class="navbar-logo">Visual<span style="color:var(--secondary)">Skill</span><span class="logo-dot"></span></a>
+    <div class="navbar-actions">
+      <a href="register.html" class="btn btn-outline btn-sm">Log In</a>
+      <a href="register.html" class="btn btn-primary btn-sm">Sign Up</a>
+    </div>
+    <button class="hamburger" id="hamburger" aria-label="Open menu" aria-expanded="false">
+      <span></span><span></span><span></span>
+    </button>
+  </div>
+</nav>
+
+<div class="mobile-nav" id="mobileNav">
+  <a href="index.html">Home</a>
+  <a href="courses.html">Courses</a>
+  <a href="career.html">Career</a>
+  <a href="about.html">About Us</a>
+  <a href="register.html" class="btn btn-primary btn-sm" style="width:fit-content;">Sign Up</a>
+</div>
+
+<section class="register-section">
+  <div style="width:100%; max-width:560px; padding: 40px 0;">
+    <div class="register-box">
+      <h2>Create Your Account</h2>
+      <p>Join 40,000+ learners growing their creative skills on VisualSkill.</p>
+
+      <form id="registerForm" novalidate>
+
+        <!-- Email -->
+        <div class="form-group">
+          <label for="email">Email Address</label>
+          <input type="email" id="email" name="email" placeholder="your@email.com" autocomplete="email" />
+          <span class="error-msg" id="emailError"></span>
+        </div>
+
+        <!-- Username -->
+        <div class="form-group">
+          <label for="username">Username</label>
+          <input type="text" id="username" name="username" placeholder="e.g. arinda_design" autocomplete="username" />
+          <span class="error-msg" id="usernameError"></span>
+        </div>
+
+        <!-- DOB + Gender -->
+        <div class="form-row">
+          <div class="form-group">
+            <label for="dob">Date of Birth</label>
+            <input type="date" id="dob" name="dob" />
+            <span class="error-msg" id="dobError"></span>
+          </div>
+          <div class="form-group">
+            <label>Gender</label>
+            <div class="gender-group">
+              <label class="radio-label">
+                <input type="radio" name="gender" value="male" /> Male
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="gender" value="female" /> Female
+              </label>
+              <label class="radio-label">
+                <input type="radio" name="gender" value="other" /> Other
+              </label>
+            </div>
+            <span class="error-msg" id="genderError"></span>
+          </div>
+        </div>
+
+        <!-- Password -->
+        <div class="form-group">
+          <label for="password">Password</label>
+          <div class="input-wrap">
+            <input type="password" id="password" name="password" placeholder="Minimum 8 characters" autocomplete="new-password" />
+          </div>
+          <span class="error-msg" id="passwordError"></span>
+        </div>
+
+        <!-- Confirm Password -->
+        <div class="form-group">
+          <label for="confirmPassword">Confirm Password</label>
+          <div class="input-wrap">
+            <input type="password" id="confirmPassword" name="confirmPassword" placeholder="Repeat your password" autocomplete="new-password" />
+          </div>
+          <span class="error-msg" id="confirmPasswordError"></span>
+        </div>
+
+        <!-- Terms -->
+        <div class="form-group">
+          <label class="checkbox-label">
+            <input type="checkbox" id="terms" name="terms" />
+            I agree to VisualSkill's <a href="#">Terms of Service</a> and <a href="#">Privacy Policy</a>. I understand my data will be used to manage my account.
+          </label>
+          <span class="error-msg" id="termsError"></span>
+        </div>
+
+        <button type="submit" class="btn btn-primary btn-block">Create Account</button>
+
+        <p class="register-login">Already have an account? <a href="register.html">Log In</a></p>
+
+      </form>
+    </div>
+  </div>
+</section>
+
+<script src="js/main.js"></script>
+</body>
+</html>
